@@ -1,7 +1,8 @@
 # ShopNest homepage
 
-A single-page, responsive React storefront built with Vite. It includes product
+A responsive React storefront built with Vite. The homepage includes product
 search, category filters, a demo bag counter, and an email signup interaction.
+The `/new` route renders `src/pages/New.tsx`.
 
 ## Run locally
 
@@ -15,9 +16,10 @@ npm run dev
 ## Deploy to Vercel without Git
 
 The project is configured in `vercel.json` to install dependencies, run the
-Vite production build, and publish the `dist/` output directory. You can deploy
-the local project folder directly with the Vercel CLI; no Git repository or
-GitHub connection is needed.
+Vite production build, publish the `dist/` output directory, and serve client
+routes such as `/new` on direct visits and refreshes. You can deploy the local
+project folder directly with the Vercel CLI; no Git repository or GitHub
+connection is needed.
 
 1. Install [Node.js](https://nodejs.org/) if it is not already installed.
 2. Open a terminal in this project folder (the folder containing `package.json`
